@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Discontinued:** This project is no longer maintained or actively developed.
+
 <p align="center">
   <br />
   <a href="https://spotifier-upi.vercel.app">
